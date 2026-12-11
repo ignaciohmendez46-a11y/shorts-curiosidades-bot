@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Sueño de los delfines",
-    "date": "2026-09-15T19:12:05.305448"
-  },
-  {
     "topic": "Soldadura en frío espacial",
     "date": "2026-09-16T06:12:05.032577"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Oro núcleo de la Tierra",
     "date": "2026-12-10T21:55:08.025347"
+  },
+  {
+    "topic": "Ruido del Sol",
+    "date": "2026-12-11T04:32:55.724024"
   }
 ]
