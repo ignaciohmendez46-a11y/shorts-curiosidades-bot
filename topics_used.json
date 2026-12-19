@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Tiempo del T-Rex",
-    "date": "2026-09-25T11:38:06.000940"
-  },
-  {
     "topic": "Día en Venus",
     "date": "2026-09-25T19:11:52.965385"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Miel que no caduca",
     "date": "2026-12-18T22:40:24.563508"
+  },
+  {
+    "topic": "Bioluminiscencia en humanos",
+    "date": "2026-12-19T11:26:59.992320"
   }
 ]
